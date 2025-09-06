@@ -18,6 +18,7 @@
     <AntiDeadZoneX>50</AntiDeadZoneX>
     <AntiDeadZoneY>50</AntiDeadZoneY>
   </RSAxialDeadOptions>
+  <Control>
     <Button>
       <DpadUp>Unbound</DpadUp>
       <DpadRight>Unbound</DpadRight>
@@ -30,4 +31,5 @@
       <DpadDown>Unbound</DpadDown>
       <DpadLeft>Unbound</DpadLeft>
     </KeyType>
+  </Control>
 </DS4Windows>
