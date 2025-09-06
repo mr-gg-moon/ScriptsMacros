@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DS4Windows Configuration Data. 03.09.2025 12:27:18 -->
+<!-- Made with DS4Windows version 3.3.3 -->
+
+<DS4Windows app_version="3.3.3" config_version="5">
+  <LSDeadZone>0</LSDeadZone>
+  <RSDeadZone>0</RSDeadZone>
+  <LSAntiDeadZone>50</LSAntiDeadZone>
+  <RSAntiDeadZone>50</RSAntiDeadZone>  <LSAxialDeadOptions>
+    <DeadZoneX>0</DeadZoneX>
+    <DeadZoneY>0</DeadZoneY>
+    <AntiDeadZoneX>50</AntiDeadZoneX>
+    <AntiDeadZoneY>50</AntiDeadZoneY>
+  </LSAxialDeadOptions>
+  <RSAxialDeadOptions>
+    <DeadZoneX>0</DeadZoneX>
+    <DeadZoneY>0</DeadZoneY>
+    <AntiDeadZoneX>50</AntiDeadZoneX>
+    <AntiDeadZoneY>50</AntiDeadZoneY>
+  </RSAxialDeadOptions>
+    <Button>
+      <DpadUp>Unbound</DpadUp>
+      <DpadRight>Unbound</DpadRight>
+      <DpadDown>Unbound</DpadDown>
+      <DpadLeft>Unbound</DpadLeft>
+    </Button>
+    <KeyType>
+      <DpadUp>Unbound</DpadUp>
+      <DpadRight>Unbound</DpadRight>
+      <DpadDown>Unbound</DpadDown>
+      <DpadLeft>Unbound</DpadLeft>
+    </KeyType>
+</DS4Windows>
